@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "lib_FS8205A") (type "KiCad") (uri "${KIPRJMOD}/lib_FS8205A.pretty") (options "") (descr ""))
+)
