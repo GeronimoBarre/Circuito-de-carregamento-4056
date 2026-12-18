@@ -9,6 +9,9 @@ Além do estudo, o projeto é compartilhado para ser utilizado como um **bloco r
 <!-- Arraste e solte o vídeo kicad_board_rotation_converted.mp4 aqui pelo editor do GitHub -->
 <video src="Media/kicad_board_rotation_converted.mp4" controls width="100%"></video>
 
+https://github.com/user-attachments/assets/03e30ea9-3da4-4318-8183-9fa3892cc442
+
+
 ## Sobre o Circuito
 
 A placa reproduz a topologia clássica de um carregador linear com circuito de proteção integrado contra sobrecarga, descarga excessiva e sobrecorrente:
