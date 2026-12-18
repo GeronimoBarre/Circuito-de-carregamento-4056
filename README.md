@@ -6,8 +6,7 @@ Além do estudo, o projeto é compartilhado para ser utilizado como um **bloco r
 
 ## Visualização 3D
 
-<!-- Arraste e solte o vídeo kicad_board_rotation_converted.mp4 aqui pelo editor do GitHub -->
-<video src="Media/kicad_board_rotation_converted.mp4" controls width="100%"></video>
+![Visualização 3D da placa](Media/kicad_board_rotation_converted.gif)
 
 ## Sobre o Circuito
 
@@ -19,7 +18,7 @@ A placa reproduz a topologia clássica de um carregador linear com circuito de p
 
 ## Esquemático
 
-![Esquemático da Placa de Carregamento TP4056](Media/Placa%20carregamento%204056%20esquematico.PNG)
+![Esquemático do circuito TP4056 com proteção](Media/Placa%20carregamento%204056%20esquematico.PNG)
 
 ## Ferramenta Utilizada
 
