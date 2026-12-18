@@ -6,17 +6,20 @@ Além do estudo, o projeto é compartilhado para ser utilizado como um **bloco r
 
 ## Visualização 3D
 
+<!-- Arraste e solte o vídeo kicad_board_rotation_converted.mp4 aqui pelo editor do GitHub -->
+<video src="Media/kicad_board_rotation_converted.mp4" controls width="100%"></video>
+
 ## Sobre o Circuito
 
 A placa reproduz a topologia clássica de um carregador linear com circuito de proteção integrado contra sobrecarga, descarga excessiva e sobrecorrente:
 
 * **Carregador (`U1`):** `TP4056-42-ESOP8` — realiza o carregamento da bateria com corrente programada em aproximadamente $1\ \text{A}$ (definida pelo resistor `R3` de $1.2\ \text{k}\Omega$).
-
 * **Proteção (`U2` + `Q1`):** CI de proteção `DW01A` atuando em conjunto com o MOSFET duplo `FS8205A`.
-
 * **Sinalização:** LEDs indicadores de status de carregamento (`D1` vermelho — `CHRG`) e carga concluída/standby (`D2` azul — `STDBY`).
 
 ## Esquemático
+
+![Esquemático da Placa de Carregamento TP4056](Media/Placa%20carregamento%204056%20esquematico.PNG)
 
 ## Ferramenta Utilizada
 
