@@ -1,6 +1,6 @@
 # Circuito de Carregamento TP4056 com Proteção
 
-Projeto desenvolvido com fins de aprendizado e prática no **KiCad**, baseado nos módulos comerciais de carregamento de baterias de lítio (Li-Ion / LiPo) de 1 célula.
+Projeto desenvolvido com fins de aprendizado e prática no **KiCad**, baseado nos módulos comerciais de carregamento de baterias de lítio (Li-Ion / LiPo 3.7V) de 1 célula.
 
 Além do estudo, o projeto é compartilhado para ser utilizado como um **bloco reutilizável** caso alguém queira integrar este circuito em um projeto maior sem precisar desenhá-lo do zero.
 
